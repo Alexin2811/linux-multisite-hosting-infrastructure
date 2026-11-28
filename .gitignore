@@ -1,0 +1,18 @@
+# Secrets and local artifacts
+*.key
+*.ppk
+*.p12
+*.pfx
+*.pem
+.env
+.env.*
+config.php
+wp-config.php
+configuration.php
+*.sql
+*.sql.gz
+*.tar.gz
+*.zip
+private/
+backups/
+authorized_keys
