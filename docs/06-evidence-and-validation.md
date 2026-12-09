@@ -10,17 +10,17 @@ This document distinguishes source screenshots, documented implementation and re
 | UFW inactive then active | scr-15.jpg, scr-16.jpg | Historical screenshots; current rules not retested |
 | DNS resolution for four sites | scr-28.jpg | Visible query output |
 | Five sites and separate DB accounts | owncloud-1.jpg, owncloud-2.jpg, owncloud-3.jpg | Visible panel inventory; isolation not tested |
-| WordPress frontend | wp-site.jpg | Visible screenshot |
-| Nextcloud interface | scr-38.jpg, scr-39.jpg | Visible screenshot |
+| WordPress frontend | wp-site.jpg | [Homepage rendered](../assets/screenshots/wordpress-frontend.png) |
+| Nextcloud interface | scr-38.jpg, scr-39.jpg | [Files interface displaying a test file](../assets/screenshots/nextcloud-files.png) |
 | Nextcloud TLS | Existing docs/03-private-cloud.md | Earlier documented recorded test, not independently rerun |
-| ownCloud runtime error | Report figure 1 | [ownCloud PHP compatibility error](../assets/screenshots/owncloud-php-compatibility.png) |
+| ownCloud runtime error | Report figure 1 | Reported PHP compatibility error |
 | ownCloud admin warnings | Report figure 2 | [ownCloud administration warnings](../assets/screenshots/owncloud-admin-warnings.png) |
 | Joomla installed | Report figure 3; joomla-1.jpg, joomla-2.jpg | [Joomla installer completion](../assets/screenshots/joomla-installation-complete.png) and archive overview |
-| OpenCart installer and catalog | Report figures 4–5; opencart-4.jpg | [OpenCart installer completion](../assets/screenshots/opencart-installation-complete.png) and [OpenCart storefront](../assets/screenshots/opencart-storefront.png) |
+| OpenCart installer and catalog | Report figures 4–5; opencart-4.jpg | Installer completion recorded in the report. [OpenCart storefront](../assets/screenshots/opencart-storefront.png) |
 | OpenCart storage correction | Report section 06 | Documented; final config not supplied |
 | MariaDB bound on IPv4 and IPv6 | Report section 01 | Documented; external reachability unknown |
 
-Original archive filenames are provenance references, not repository links. The five linked PNGs come from the report’s embedded figures. The browser address bar was cropped from Figure 1. The archive is not included because it contains account identifiers, administrative screenshots and installer forms.
+Original archive filenames are provenance references, not repository links. The five linked PNGs come from the deployment report and its accompanying screenshots. The WordPress and Nextcloud images were cropped to show the application interfaces. The archive is not included because it contains account identifiers, administrative screenshots and installer forms.
 
 ## Remaining checks
 

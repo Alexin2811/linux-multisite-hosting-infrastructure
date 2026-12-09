@@ -4,6 +4,10 @@
 
 Nextcloud was deployed as a self-hosted collaboration platform. The user confirmed successful HTTPS access and local multimedia device detection in Nextcloud Talk. A separate file-storage test was documented in the screenshot collection.
 
+![Nextcloud Files](../assets/screenshots/nextcloud-files.png)
+
+*Nextcloud Files displayed a test file in the lab folder.*
+
 ## Private certificate authority
 
 A private root CA was created to establish trust for HTTPS within the lab. The server certificate was issued for the Nextcloud hostname. Client systems must explicitly trust the appropriate CA certificate; private CA keys must remain protected and must never be committed.

@@ -21,6 +21,10 @@ ISPConfig provides centralized management of Apache virtual hosts, database prov
 
 This is a reusable operational approach, not a claim that every step has been validated for every application.
 
+![WordPress frontend](../assets/screenshots/wordpress-frontend.png)
+
+*The deployed WordPress homepage rendered in the browser.*
+
 ## PHP execution and storage
 
 Apache uses event MPM and proxy_fcgi according to the December 9 report. PHP CLI 8.3.37 does not establish any individual website's runtime. PHP-FPM services 8.2, 8.3, 8.4 and 8.5 were documented, with 7.4 added for ownCloud. Exact PHP selections for the other applications are not established by the report.

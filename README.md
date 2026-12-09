@@ -67,14 +67,14 @@ PHP 7.4 is a legacy compatibility workaround in an isolated lab, not a recommend
 
 ## Technical evidence
 
-The [evidence and validation index](docs/06-evidence-and-validation.md) records the source materials and scope of each claim. The table links to five screenshots recovered from the deployment report.
+The [evidence and validation index](docs/06-evidence-and-validation.md) records the source materials and scope of each claim. The table links to one screenshot per deployed application.
 
 | Evidence | What it establishes |
 |---|---|
-| [ownCloud PHP compatibility error](assets/screenshots/owncloud-php-compatibility.png) | Installer rejected PHP 8.5.13 |
+| [WordPress frontend](assets/screenshots/wordpress-frontend.png) | The deployed homepage rendered |
+| [Nextcloud Files](assets/screenshots/nextcloud-files.png) | The Files interface displayed a test file |
 | [ownCloud administration warnings](assets/screenshots/owncloud-admin-warnings.png) | Administration interface reached; not evidence of hardening completion |
 | [Joomla installer completion](assets/screenshots/joomla-installation-complete.png) | Installer reported success; output buffering warning visible |
-| [OpenCart installer completion](assets/screenshots/opencart-installation-complete.png) | Installer reached step 4/4; cleanup reminder remains |
 | [OpenCart storefront](assets/screenshots/opencart-storefront.png) | Demo catalog and categories rendered |
 
 ## Documentation

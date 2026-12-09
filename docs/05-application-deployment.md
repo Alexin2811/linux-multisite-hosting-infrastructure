@@ -17,10 +17,6 @@ sudo systemctl restart php7.4-fpm
 
 PHP 7.4 is past upstream support. This is an isolated lab workaround; package availability and security support must be checked before reproduction.
 
-![ownCloud PHP compatibility error](../assets/screenshots/owncloud-php-compatibility.png)
-
-*The ownCloud installer rejected the active PHP 8.5.13 runtime.*
-
 ### Database authentication
 
 The report records SQLSTATE 1045 and an initial username lookup returning no matching user. ISPConfig client C5 account prefixes were identified as relevant. The following diagnostic was proposed:
@@ -87,10 +83,6 @@ define('DIR_STORAGE', '/var/www/clients/client3/web3/private/storage/');
 The reported correction retained `open_basedir` and the storefront rendered. No final independent path/permission check is supplied. Moving backup configurations encountered Permission denied and cleanup was deferred. Before wider access, verify and remove sensitive backup copies from the document root, review installer and upload directories, and confirm the old storage is no longer needed. Do not delete files blindly.
 
 The demo catalog rendered; payment, checkout, order processing and a comprehensive functional test were not performed.
-
-![OpenCart installer completion](../assets/screenshots/opencart-installation-complete.png)
-
-*OpenCart reached step 4 of 4 and still displayed the installer-directory cleanup reminder.*
 
 ![OpenCart storefront](../assets/screenshots/opencart-storefront.png)
 
