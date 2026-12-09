@@ -11,10 +11,6 @@ The project started on Ubuntu 26.10 and was rebuilt on Ubuntu Server 24.04.5 LTS
 - Configured local hostname resolution; the final environment uses the my-projekt.com lab namespace.
 - Preserved the Windows hosts configuration as a local name-resolution technique, with entries adjusted for the final environment.
 
-![VMware virtual machine settings](../assets/screenshots/vm-settings.png)
-
-*The initial VM settings show 2 virtual CPUs, 4 GB of RAM, a 40 GB disk, and NAT networking.*
-
 ## SSH hardening
 
 The following configuration was applied and tested during the initial build. Revalidate effective settings on the final host before treating this as a current security audit.

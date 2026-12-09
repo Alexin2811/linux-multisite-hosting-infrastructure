@@ -4,7 +4,6 @@ This document distinguishes source screenshots, documented implementation and re
 
 | Claim | Source reference | Evidence status |
 |---|---|---|
-| Initial VMware VM settings | scr-1.jpg | [2 vCPUs, 4 GB RAM, 40 GB disk, NAT](../assets/screenshots/vm-settings.png) |
 | Ubuntu 24.04.5 LTS; private IP 192.168.152.200 | scr-2.jpg, scr-4.jpg | Visible screenshot |
 | SSH directives | scr-5.jpg | Visible configuration excerpt; effective settings not retested |
 | ISPConfig dashboard | scr-11.jpg | Visible screenshot |
@@ -22,7 +21,7 @@ This document distinguishes source screenshots, documented implementation and re
 | OpenCart storage correction | Report section 06 | Documented; final config not supplied |
 | MariaDB bound on IPv4 and IPv6 | Report section 01 | Documented; external reachability unknown |
 
-Original archive filenames are provenance references, not repository links. The linked PNGs come from the deployment report and its accompanying screenshots. The WordPress, Nextcloud, and ownCloud screenshots were cropped to show the application interfaces. The ownCloud account identifiers and VMware host path were redacted. The archive is not included because it contains account identifiers, administrative screenshots and installer forms.
+Original archive filenames are provenance references, not repository links. The linked PNGs come from the deployment report and its accompanying screenshots. The WordPress, Nextcloud, and ownCloud screenshots were cropped to show the application interfaces. The ownCloud account identifiers were redacted. The archive is not included because it contains account identifiers, administrative screenshots and installer forms.
 
 ## Remaining checks
 
