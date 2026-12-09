@@ -16,3 +16,13 @@ configuration.php
 private/
 backups/
 authorized_keys
+
+# Configuration backups and local credentials
+*.bak
+*.backup
+*.old
+*.log
+id_rsa
+id_ed25519
+secrets/
+credentials/
