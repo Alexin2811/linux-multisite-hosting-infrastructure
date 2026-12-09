@@ -72,8 +72,8 @@ The [evidence and validation index](docs/06-evidence-and-validation.md) records 
 | Evidence | What it establishes |
 |---|---|
 | [WordPress frontend](assets/screenshots/wordpress-frontend.png) | The deployed homepage rendered |
-| [Nextcloud Files](assets/screenshots/nextcloud-files.png) | The Files interface displayed a test file |
-| [ownCloud administration warnings](assets/screenshots/owncloud-admin-warnings.png) | Administration interface reached; not evidence of hardening completion |
+| [Nextcloud dashboard](assets/screenshots/nextcloud-dashboard.png) | The dashboard loaded and displayed its widgets |
+| [ownCloud personal settings](assets/screenshots/owncloud-settings.png) | The personal settings page loaded for an administrator account |
 | [Joomla installer completion](assets/screenshots/joomla-installation-complete.png) | Installer reported success; output buffering warning visible |
 | [OpenCart storefront](assets/screenshots/opencart-storefront.png) | Demo catalog and categories rendered |
 

@@ -27,9 +27,9 @@ sudo mariadb -e "SELECT User, Host FROM mysql.user WHERE User LIKE '%owncloud%';
 
 `-e` executes the SQL statement and exits. This read-only query lists matching account names and allowed hosts, not passwords. The final credentials are deliberately omitted. The administration interface was reached, but warnings about HTTP, caching, cron, locking and integrity remain unverified.
 
-![ownCloud administration warnings](../assets/screenshots/owncloud-admin-warnings.png)
+![ownCloud personal settings](../assets/screenshots/owncloud-settings.png)
 
-*The ownCloud administration interface displayed warnings about HTTP, caching, cron, file locking, and integrity checks.*
+*The ownCloud personal settings page loaded for an administrator account. Account identifiers are redacted.*
 
 ## Joomla
 

@@ -4,9 +4,9 @@
 
 Nextcloud was deployed as a self-hosted collaboration platform. The user confirmed successful HTTPS access and local multimedia device detection in Nextcloud Talk. A separate file-storage test was documented in the screenshot collection.
 
-![Nextcloud Files](../assets/screenshots/nextcloud-files.png)
+![Nextcloud dashboard](../assets/screenshots/nextcloud-dashboard.png)
 
-*Nextcloud Files displayed a test file in the lab folder.*
+*The Nextcloud dashboard loaded with recommended files, discussion, mail, and calendar widgets.*
 
 ## Private certificate authority
 
