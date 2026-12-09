@@ -1,64 +1,93 @@
 # Linux Multi-Site Hosting Infrastructure
 
-**Phase 1 — Core Infrastructure & Private Cloud** | Homelab / portfolio project | In progress
+**Application deployment complete (5/5)** · Private-network homelab · Security and operational validation ongoing
 
-A hands-on Linux infrastructure project documenting deployment, administration, troubleshooting and security of a self-hosted multi-site platform.
+A hands-on Linux system administration portfolio documenting a single-host, ISPConfig-managed hosting platform. The project demonstrates application deployment, per-site PHP runtime selection, database provisioning, private PKI and practical troubleshooting. It is not a production or high-availability deployment.
 
 ## Architecture
 
 ```mermaid
 flowchart TD
- C[LAN clients] --> A[Apache virtual hosts]
- I[ISPConfig control panel] -. management .-> A
- I -. management .-> D[BIND9 DNS]
- C --> D
- A --> W[WordPress]
- A --> N[Nextcloud]
- A -. planned .-> J[Joomla]
- A -. planned .-> O[OpenCart]
- W --> M[(MariaDB)]
- N --> M
- P[Private CA] -. TLS trust .-> C
- P -. certificates .-> A
+    C[LAN clients] --> D[BIND9 DNS]
+    C --> A[Apache name-based virtual hosts]
+    I[ISPConfig 3] -. management .-> D
+    I -. management .-> A
+    I -. provisioning .-> M
+    A --> F[Per-site PHP-FPM]
+    F --> W[WordPress]
+    F --> N[Nextcloud]
+    F --> OC[ownCloud - PHP 7.4]
+    F --> J[Joomla]
+    F --> O[OpenCart]
+    W --> M[(Local MariaDB)]
+    N --> M
+    OC --> M
+    J --> M
+    O --> M
+    P[Private CA] -. client trust .-> C
+    P -. verified Nextcloud certificate .-> A
 ```
+
+All services shown are within the single-host lab, except the clients. The CA is a logical trust component, not an additional server. DNS and HTTPS validation have different scopes; see the validation notes.
 
 ## Environment
 
 | Component | Configuration |
 |---|---|
 | OS | Ubuntu Server 24.04.5 LTS |
-| Hypervisor | VMware |
-| Architecture | AMD64 |
-| CPU / RAM / disk | 2 vCPU / 4 GB / 40 GB (lab configuration) |
-| Hosting control panel | ISPConfig 3 |
-| Web and database | Apache2, PHP-FPM, MariaDB |
+| Virtualization | VMware; AMD64; 2 vCPU / 4 GB RAM / 40 GB disk (initial lab configuration) |
+| Hosting panel | ISPConfig 3 |
+| Web server | Apache2; event MPM and proxy_fcgi |
+| PHP | CLI 8.3.37 in the December 9 report; PHP-FPM 8.2–8.5 plus 7.4 |
+| Database | Local MariaDB; application-specific databases and accounts |
 | Network services | BIND9, SSH, UFW |
-| Cloud | Nextcloud with Talk |
-| Security | SSH public-key authentication, private CA, HTTPS |
+| Lab server | 192.168.152.200 (private IPv4 address) |
+| TLS | Private CA; recorded Nextcloud certificate verification |
 
-## Implementation status
+PHP 7.4 is a legacy compatibility workaround in an isolated lab, not a recommended public-hosting runtime. Nginx, distributed storage and redundant backends are not part of this deployment.
 
-| Milestone | Status |
+## Application status
+
+| Application | Role | Observed or documented result |
+|---|---|---|
+| WordPress | CMS | Deployed; frontend screenshot |
+| Nextcloud | File storage and collaboration | Deployed; recorded TLS verification; local Talk device discovery |
+| ownCloud | File storage | Installed; administration interface reached; security warnings remain unverified |
+| Joomla | CMS | Installer completion and frontend/admin screenshots |
+| OpenCart | E-commerce | Installer completion, storefront and admin dashboard; checkout not tested |
+
+## Engineering highlights
+
+- Independent Apache virtual hosts managed through ISPConfig.
+- Per-site PHP-FPM selection without globally downgrading PHP.
+- MariaDB authentication troubleshooting, including ISPConfig client prefixes.
+- Correcting OpenCart document-root layout and missing configuration templates.
+- Relocating OpenCart storage into the site's private directory while retaining `open_basedir`; final cleanup remains pending.
+- SSH hardening, private PKI and targeted TLS verification from earlier milestones.
+
+## Technical evidence
+
+The [evidence and validation index](docs/06-evidence-and-validation.md) records the source materials and scope of each claim. Five reviewed screenshots are retained in the offline update package; publication of the image files is pending.
+
+| Evidence | What it establishes |
 |---|---|
-| Linux installation and LVM | Completed |
-| Timezone and Chrony NTP | Completed during base setup |
-| SSH key authentication and hardening | Completed during base setup |
-| ISPConfig and virtual hosting | Deployed |
-| DNS and firewall configuration | Configured |
-| WordPress | Deployed |
-| Nextcloud | Deployed |
-| Private CA and Nextcloud TLS | Verified |
-| Nextcloud Talk device detection | Verified locally; end-to-end call pending |
-| Joomla and OpenCart | Planned |
-| Isolation, resource and restore tests | Pending |
+| ownCloud PHP compatibility error | Installer rejected PHP 8.5.13 |
+| ownCloud administration warnings | Administration interface reached; not evidence of hardening completion |
+| Joomla installer completion | Installer reported success; output buffering warning visible |
+| OpenCart installer completion | Installer reached step 4/4; cleanup reminder remains |
+| OpenCart storefront | Demo catalog and categories rendered |
 
-## Technical documentation
+## Documentation
 
 - [01 — Base server and deployment](docs/01-base-server.md)
 - [02 — Hosting and application deployment](docs/02-hosting.md)
 - [03 — Private PKI and Nextcloud](docs/03-private-cloud.md)
 - [04 — Troubleshooting and verification](docs/04-troubleshooting.md)
+- [05 — Application deployment completion](docs/05-application-deployment.md)
+- [06 — Evidence and validation scope](docs/06-evidence-and-validation.md)
 
-## Scope and security
+## Security and limitations
 
-This is a private-network learning environment, not a production or high-availability service. The architecture uses a single host and therefore has single points of failure. Credentials, private keys and unredacted sensitive screenshots are excluded. Screenshots and additional validation results will be added after review.
+Application installation is complete. Full TLS coverage, effective firewall and database access controls, cross-site isolation, ownCloud warning remediation, OpenCart backup/installer cleanup, backup restoration and end-to-end functional tests are not established. The December 9 report records MariaDB listening on IPv4 and IPv6; socket binding alone does not establish network reachability. PHP 7.4 requires a supported upgrade path before any public deployment.
+
+No private keys, live credentials, raw configuration backups or original archives are included in this update. Do not expose this lab to the public internet without a separate security review.
