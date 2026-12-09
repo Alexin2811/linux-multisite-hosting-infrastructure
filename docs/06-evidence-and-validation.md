@@ -15,7 +15,7 @@ This document distinguishes source screenshots, documented implementation and re
 | Nextcloud TLS | Existing docs/03-private-cloud.md | Earlier documented recorded test, not independently rerun |
 | ownCloud runtime error | Report figure 1 | Reported PHP compatibility error |
 | ownCloud admin warnings | Report figure 2 | Warnings recorded in the deployment report |
-| ownCloud personal settings | owncloud-9.jpg | [Settings for an administrator account](../assets/screenshots/owncloud-settings.png) |
+| ownCloud external storage settings | owncloud-11.jpg | [External storage shown as disabled](../assets/screenshots/owncloud-storage.png) |
 | Joomla frontend | joomla-2.jpg | [Joomla homepage](../assets/screenshots/joomla-frontend.png) |
 | OpenCart installer and catalog | Report figures 4–5; opencart-4.jpg | Installer completion recorded in the report. [OpenCart storefront](../assets/screenshots/opencart-storefront.png) |
 | OpenCart storage correction | Report section 06 | Documented; final config not supplied |
