@@ -35,9 +35,9 @@ sudo mariadb -e "SELECT User, Host FROM mysql.user WHERE User LIKE '%owncloud%';
 
 An existing virtual host was used and the installation wizard confirmed success. Additional archive screenshots show the frontend and admin dashboard. The wizard displayed Output Buffering as On; setting `output_buffering = Off` per site in ISPConfig was proposed, not confirmed. No full functionality or HTTPS test is established.
 
-![Joomla installer completion](../assets/screenshots/joomla-installation-complete.png)
+![Joomla homepage](../assets/screenshots/joomla-frontend.png)
 
-*Joomla reported installation success and showed Output Buffering as On.*
+*The deployed Joomla homepage rendered the Cassiopeia template with sample content.*
 
 ## OpenCart
 

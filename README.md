@@ -74,7 +74,7 @@ The [evidence and validation index](docs/06-evidence-and-validation.md) records 
 | [WordPress frontend](assets/screenshots/wordpress-frontend.png) | The deployed homepage rendered |
 | [Nextcloud dashboard](assets/screenshots/nextcloud-dashboard.png) | The dashboard loaded and displayed its widgets |
 | [ownCloud personal settings](assets/screenshots/owncloud-settings.png) | The personal settings page loaded for an administrator account |
-| [Joomla installer completion](assets/screenshots/joomla-installation-complete.png) | Installer reported success; output buffering warning visible |
+| [Joomla homepage](assets/screenshots/joomla-frontend.png) | The deployed site rendered the Cassiopeia homepage |
 | [OpenCart storefront](assets/screenshots/opencart-storefront.png) | Demo catalog and categories rendered |
 
 ## Documentation

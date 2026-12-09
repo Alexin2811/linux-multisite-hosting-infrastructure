@@ -17,7 +17,7 @@ This document distinguishes source screenshots, documented implementation and re
 | ownCloud runtime error | Report figure 1 | Reported PHP compatibility error |
 | ownCloud admin warnings | Report figure 2 | Warnings recorded in the deployment report |
 | ownCloud personal settings | owncloud-9.jpg | [Settings for an administrator account](../assets/screenshots/owncloud-settings.png) |
-| Joomla installed | Report figure 3; joomla-1.jpg, joomla-2.jpg | [Joomla installer completion](../assets/screenshots/joomla-installation-complete.png) and archive overview |
+| Joomla frontend | joomla-2.jpg | [Joomla homepage](../assets/screenshots/joomla-frontend.png) |
 | OpenCart installer and catalog | Report figures 4–5; opencart-4.jpg | Installer completion recorded in the report. [OpenCart storefront](../assets/screenshots/opencart-storefront.png) |
 | OpenCart storage correction | Report section 06 | Documented; final config not supplied |
 | MariaDB bound on IPv4 and IPv6 | Report section 01 | Documented; external reachability unknown |
