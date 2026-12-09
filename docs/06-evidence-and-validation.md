@@ -13,14 +13,14 @@ This document distinguishes source screenshots, documented implementation and re
 | WordPress frontend | wp-site.jpg | Visible screenshot |
 | Nextcloud interface | scr-38.jpg, scr-39.jpg | Visible screenshot |
 | Nextcloud TLS | Existing docs/03-private-cloud.md | Earlier documented recorded test, not independently rerun |
-| ownCloud runtime error | Report figure 1 | Selected screenshot |
-| ownCloud admin warnings | Report figure 2 | Selected screenshot |
-| Joomla installed | Report figure 3; joomla-1.jpg, joomla-2.jpg | Selected screenshot and archive overview |
-| OpenCart installer and catalog | Report figures 4–5; opencart-4.jpg | Selected screenshots and archive overview |
+| ownCloud runtime error | Report figure 1 | [ownCloud PHP compatibility error](../assets/screenshots/owncloud-php-compatibility.png) |
+| ownCloud admin warnings | Report figure 2 | [ownCloud administration warnings](../assets/screenshots/owncloud-admin-warnings.png) |
+| Joomla installed | Report figure 3; joomla-1.jpg, joomla-2.jpg | [Joomla installer completion](../assets/screenshots/joomla-installation-complete.png) and archive overview |
+| OpenCart installer and catalog | Report figures 4–5; opencart-4.jpg | [OpenCart installer completion](../assets/screenshots/opencart-installation-complete.png) and [OpenCart storefront](../assets/screenshots/opencart-storefront.png) |
 | OpenCart storage correction | Report section 06 | Documented; final config not supplied |
 | MariaDB bound on IPv4 and IPv6 | Report section 01 | Documented; external reachability unknown |
 
-Original archive filenames are provenance references, not repository links. Five reviewed images derived from the report's embedded images are retained in the offline update package. Publication of those images is pending. The archive is not included because it contains account identifiers, administrative screenshots and installer forms.
+Original archive filenames are provenance references, not repository links. The five linked PNGs come from the report’s embedded figures. The browser address bar was cropped from Figure 1. The archive is not included because it contains account identifiers, administrative screenshots and installer forms.
 
 ## Remaining checks
 

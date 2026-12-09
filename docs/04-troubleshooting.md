@@ -25,6 +25,10 @@ The initial grep filter was case-sensitive, while the installed sshd output used
 | OpenCart open_basedir warning | Private storage copy and DIR_STORAGE correction documented; storefront rendered |
 | OpenCart backup move Permission denied | Cleanup deferred; not a resolved issue |
 
+![ownCloud PHP compatibility error](../assets/screenshots/owncloud-php-compatibility.png)
+
+*The ownCloud installer rejected the active PHP 8.5.13 runtime.*
+
 For commands, evidence and outstanding work, see [application deployment](05-application-deployment.md).
 
 ## Evidence and remaining validation

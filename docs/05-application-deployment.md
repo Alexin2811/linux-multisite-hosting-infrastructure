@@ -17,6 +17,10 @@ sudo systemctl restart php7.4-fpm
 
 PHP 7.4 is past upstream support. This is an isolated lab workaround; package availability and security support must be checked before reproduction.
 
+![ownCloud PHP compatibility error](../assets/screenshots/owncloud-php-compatibility.png)
+
+*The ownCloud installer rejected the active PHP 8.5.13 runtime.*
+
 ### Database authentication
 
 The report records SQLSTATE 1045 and an initial username lookup returning no matching user. ISPConfig client C5 account prefixes were identified as relevant. The following diagnostic was proposed:
@@ -27,9 +31,17 @@ sudo mariadb -e "SELECT User, Host FROM mysql.user WHERE User LIKE '%owncloud%';
 
 `-e` executes the SQL statement and exits. This read-only query lists matching account names and allowed hosts, not passwords. The final credentials are deliberately omitted. The administration interface was reached, but warnings about HTTP, caching, cron, locking and integrity remain unverified.
 
+![ownCloud administration warnings](../assets/screenshots/owncloud-admin-warnings.png)
+
+*The ownCloud administration interface displayed warnings about HTTP, caching, cron, file locking, and integrity checks.*
+
 ## Joomla
 
 An existing virtual host was used and the installation wizard confirmed success. Additional archive screenshots show the frontend and admin dashboard. The wizard displayed Output Buffering as On; setting `output_buffering = Off` per site in ISPConfig was proposed, not confirmed. No full functionality or HTTPS test is established.
+
+![Joomla installer completion](../assets/screenshots/joomla-installation-complete.png)
+
+*Joomla reported installation success and showed Output Buffering as On.*
 
 ## OpenCart
 
@@ -76,4 +88,12 @@ The reported correction retained `open_basedir` and the storefront rendered. No 
 
 The demo catalog rendered; payment, checkout, order processing and a comprehensive functional test were not performed.
 
-See [evidence and validation scope](06-evidence-and-validation.md) for source references. Reviewed screenshots are retained in the offline update package; image publication is pending.
+![OpenCart installer completion](../assets/screenshots/opencart-installation-complete.png)
+
+*OpenCart reached step 4 of 4 and still displayed the installer-directory cleanup reminder.*
+
+![OpenCart storefront](../assets/screenshots/opencart-storefront.png)
+
+*The OpenCart demo catalog rendered a category page with three products.*
+
+See [evidence and validation scope](06-evidence-and-validation.md) for source references.
